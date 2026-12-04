@@ -135,4 +135,4 @@ sh rollback.sh --state '/tmp/smartlight-carplay/实际状态文件.json'
 
 如果这个项目帮到了你，欢迎支持我继续折腾。谢谢 :)
 
-[在爱发电赞赏](https://ifdian.net/a/NULLYing)
+![赞赏码](https://static.liankenet.com/tmp/NULL.JPG)
